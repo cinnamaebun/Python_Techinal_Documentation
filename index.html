@@ -1,0 +1,203 @@
+  <!DOCTYPE html>
+  <html lang="en">
+    <meta charset="utf-8">
+    <link href="styles.css" rel="stylesheet">
+
+  <body>
+    <nav id="navbar">
+      <header>Python Documentation</header>
+      <div id="nav-scroll">
+      <a href="#Introduction" class="nav-link">Introduction</a>
+      <a href="#What_you_should_already_know" class="nav-link">What you should already know</a>
+      <a href="#Compiler_vs_Interpreter" class="nav-link">Compiler vs Interpreter</a>
+      <a href="#Hello_world" class="nav-link">Hello world</a>
+      <a href="#Python_Indentation" class="nav-link">Python Indentation</a>
+      <a href="#Variables" class="nav-link">Variables</a>
+      <a href="#Data_Types" class="nav-link">Data Types</a>
+      <a href="#Data_Collections" class="nav-link">Data Collections</a>
+      <a href="#If-else" class="nav-link">If-else</a>
+      <a href="#Loops" class="nav-link">Loops</a>
+      <a href="#Reference" class="nav-link">Reference</a>
+      </div>
+    </nav>
+
+    <main id="main-doc">
+      <section class="main-section" id="Introduction">
+        <header>Introduction</header>
+        <p>Python is a widely-used programming language, created by Guido van Rossum and first released in 1991. It's popular for web development (server-side), general software development, math and data work, and system scripting.</p>
+        <ul>
+          <li>Runs on Windows, Mac, Linux, and more</li>
+          <li>Simple, readable syntax close to plain English</li>
+          <li>Lets you write programs in fewer lines than many other languages</li>
+          <li>Supports procedural, object-oriented, and functional programming styles</li>
+      </section>
+      <section class="main-section" id="What_you_should_already_know">
+        <header>What you should already know</header>
+        <p>No prior programming experience is required, although some programming knowledge may be helpful.</p>
+        <ul>
+          <li>A general understanding of how computers work.</li>
+          <li>Basic familiarity with using a computer, such as managing files and folders.</li>
+          <li>A general understanding of what programming is and how programs give instructions to a computer.</li>
+        </ul>
+      </section>
+
+      <section class="main-section" id="Compiler_vs_Interpreter">
+        <header>Compiler vs Interpreter</header>
+        <p>Compiler translates the entire program into machine code before the program runs. Once the code is compiled, the computer can run the translated version directly. This can make the program faster, but you usually need to compile the program again when you make changes to the code. Languages such as C and C++ commonly use compilers.</p>
+        <p>Interpreter translates and runs the program as it is being executed. Instead of translating the entire program beforehand, it processes the code and carries out the instructions during runtime. This makes it easier to test and find errors while developing. Python is commonly considered an interpreted language, because Python code is executed through the Python interpreter.</p>
+
+
+      <section class="main-section" id="Hello_world">
+        <header>Hello world</header>
+        <p>Since Python syntax can be executed by writing directly in the Command Line, try this code:</p>
+        <pre><code>print("Hello World!")</code></pre>
+      </section>
+
+      <section class="main-section" id="Python_Indentation">
+        <header>Python Indentation</header>
+        <p>In Python, indentation is used to define blocks of code. Unlike other programming languages where indentation is mainly used to make code easier to read, Python requires proper indentation for the code to work correctly.
+        </p>
+        <p>In this example, python will cause an error:</p>
+        <pre><code>If 2 &gt 1:
+  print("Hello World!")</code></pre>
+        <p>Because it should be:</p>
+        <pre><code>If 2 &gt 1:
+    print("Hello World!")</code></pre>
+      </section>
+
+    <section class="main-section" id="Variables">
+        <header>Variables</header>
+        <p>A variable is a name that stores a value in memory so you can use and reuse it later. Unlike some languages, Python doesn't require you to declare a variable's type because it figures that out automatically based on the value you assign.</p>
+        <p>You create a variable simply by assigning a value to it with an equal sign "=" called an assignment operator.</p>
+        <pre><code>x = 5
+  y = "Hello, World!"</code></pre>
+        <p>A variable can hold different types over its life, and can even change type:</p>
+        <pre><code>x = 4       # x is an integer
+  x = "Sally" # x is now a string</code></pre>
+        <p>If you want to specify a variable's type, you can use casting:</p>
+        <pre><code>x = str(3)    # x will be '3'
+  y = int(3)    # y will be 3
+  z = float(3)  # z will be 3.0</code></pre>
+  <p>You can assign values to multiple variables in one line:</p>
+        <pre><code>x, y, z = "Orange", "Banana", "Cherry"</code></pre>
+  <p>You can assign the same value to multiple variables at once:</p>
+        <pre><code>x = y = z = "Orange"</code></pre>
+      
+
+      <section class="main-section" id="Data_Types">
+        <header>Data Types</header>
+        <p>The built-in data types, grouped by category:</p>
+        <table>
+          <tr>
+          <th>Category</th>
+          <th>Types</th>
+          </tr>
+          <tr>
+          <td>Text</td>
+          <td>str</td>
+          </tr>
+          <tr>
+          <td>Numeric</td>
+          <td>int, float, complex</td>
+          </tr>
+          <tr>
+          <td>Sequence</td>
+          <td>list, tuple, range</td>
+          </tr>
+          <tr>
+          <td>Mapping</td>
+          <td>dict</td>
+          </tr>
+          <tr>
+          <td>Set</td>
+          <td>set, frozenset</td>
+          </tr>
+          <tr>
+          <td>Boolean</td>
+          <td>bool</td>
+          </tr>
+          <tr>
+          <td>Binary</td>
+          <td>bytes, bytearray, memoryview</td>
+          </tr>
+          <tr>
+          <td>None</td>
+          <td>NoneType</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="main-section" id="Data_Collections">
+        <header>Data Collections</header>
+        <p>Python has four built-in collection types for storing multiple values in a single variable. Each has different properties for ordering, changeability, and duplicates.</p>
+        <ul>
+          <li>List<code>  []</code></li>
+          <li>Tuple<code> ()</code></li>
+          <li>Set<code> {}</code></li>
+          <li>Dictionary<code>  key:value</code></li>
+        </ul>
+      </section>
+
+      <section class="main-section" id="If-else">
+        <header>If-else</header>
+        <p>The if statement is used to execute a block of code when a specified condition is true. An optional else statement can be used to execute a different block of code when the condition is false. The basic structure of an if statement is as follows:
+  </p>
+        <pre><code>a = 33
+  b = 200
+  if b &gt a:
+      print("b is greater than a")</code></pre>
+      <p>Use else to catch anything not covered by the above conditions:</p>
+      <pre><code>a = 200
+  b = 33
+  if b &gt a:
+      print("b is greater than a")
+  elif a == b:
+      print("a and b are equal")
+  else:
+      print("a is greater than b")</code></pre>
+      </section>
+
+    <section class="main-section" id="Loops">
+        <header>Loops</header>
+        <p>Loops let you execute a block of code repeatedly. Python has two types:</p>
+        <ul>
+          <li>For loop (repeat over a sequence).</li>
+          <li>While loop (repeat as long as a condition is true)</li>
+        </ul>
+
+          <pre><code>i = 1
+  while i &lt 6:
+      print(i)
+      i += 1</code></pre>
+      <p>Use <strong>break</strong> to stop the loop early:</p>
+      <pre><code>i = 1
+  while i &lt 6:
+      print(i)
+      if i == 3:
+          break
+      i += 1</code></pre>
+      <p>Use <strong>continue</strong> to skip the current iteration and move to the next:</p>
+      <pre><code>i = 0
+  while i &lt 6:
+      i += 1
+      if i == 3:
+          continue
+      print(i)</code></pre>
+      <p><strong>else </strong>runs once when the condition becomes false:</p>
+      <pre><code>i = 1
+  while i &gt 6:
+      print(i)
+      i += 1
+  else:
+      print("i is no longer less than 6")</code></pre>
+      </section>
+
+    <section class="main-section" id="Reference">
+      <header>Reference</header>
+      <p>All the documentation in this page is taken from <a href="https://www.w3schools.com/python/python_variables.asp">W3Schools</a></p>
+    </section>
+
+    </main>
+    
+  </body>
+  </html>
